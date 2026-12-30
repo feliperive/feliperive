@@ -32,7 +32,7 @@ El código es privado, así que cuento el problema y la solución.
 
 ### Herramientas
 
-Claude Code · MCP · API de WhatsApp Business · API de Instagram · Shopify · Supabase · Vercel · Resend · GitHub
+Claude Code · n8n · MCP · API de WhatsApp Business · API de Instagram · Shopify · Supabase · Vercel · Resend · GitHub
 
 ### Estudios
 
